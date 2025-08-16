@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para o Amor da Minha Vida ❤️</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #ffb6c1, #ff69b4, #ff1493);
+      color: white;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    header {
+      padding: 40px 20px;
+      background: rgba(0, 0, 0, 0.2);
+    }
+
+    header h1 {
+      font-size: 3em;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2em;
+      font-style: italic;
+    }
+
+    section {
+      padding: 40px 20px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 15px;
+      padding: 20px;
+      margin: 20px auto;
+      max-width: 600px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    .card h2 {
+      margin-bottom: 15px;
+      color: #ffe4e1;
+    }
+
+    .gallery img {
+      width: 200px;
+      border-radius: 15px;
+      margin: 10px;
+      transition: transform 0.3s;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.1);
+    }
+
+    footer {
+      margin-top: 40px;
+      padding: 20px;
+      background: rgba(0,0,0,0.3);
+      font-size: 1.1em;
+    }
+
+    /* Animação dos corações */
+    .heart {
+      position: fixed;
+      top: -10px;
+      font-size: 24px;
+      animation: fall linear forwards;
+      color: #ffdde1;
+      text-shadow: 0 0 5px #ff1e56;
+    }
+
+    @keyframes fall {
+      to {
+        transform: translateY(100vh);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>💘 Para Você, Meu Amor 💘</h1>
+    <p>Um cantinho só nosso, feito com carinho</p>
+  </header>
+
+  <section>
+    <div class="card">
+      <h2>💌 O quanto eu te amo</h2>
+      <p>Você é a razão dos meus sorrisos, a inspiração dos meus sonhos e a melhor parte dos meus dias. 
+      Quero estar sempre ao seu lado, cuidando de você e te amando cada vez mais.</p>
+    </div>
+
+    <div class="card">
+      <h2>🌹 Momentos Especiais</h2>
+      <div class="gallery">
+        <img src="foto1.jpg" alt="Nós dois">
+        <img src="foto2.jpg" alt="Momentos felizes">
+        <img src="foto3.jpg" alt="Lembrança especial">
+      </div>
+    </div>
+
+    <div class="card">
+        <h2>🎶 Nossa música</h2>
+        <button onclick="document.getElementById('musica').play()">▶️ Tocar Música</button>
+        <button onclick="document.getElementById('musica').pause()">⏸️ Pausar Música</button>
+      
+        <audio id="musica">
+          <source src="Yago Oproprio - Helipa (Clipe Oficial).mp3" type="Helipa">
+          Seu navegador não suporta o player de música.
+        </audio>
+      </div>
+  </section>
+
+  <footer>
+    <p>❤️ Para sempre juntos ❤️</p>
+  </footer>
+
+  <!-- Script dos corações -->
+  <script>
+    function createHeart() {
+      const heart = document.createElement("div");
+      heart.classList.add("heart");
+      heart.innerHTML = "💖";
+      heart.style.left = Math.random() * window.innerWidth + "px";
+      heart.style.animationDuration = (3 + Math.random() * 5) + "s"; // Velocidade
+      document.body.appendChild(heart);
+
+      setTimeout(() => {
+        heart.remove();
+      }, 8000);
+    }
+
+    setInterval(createHeart, 500);
+  </script>
+
+</body>
+</html>
